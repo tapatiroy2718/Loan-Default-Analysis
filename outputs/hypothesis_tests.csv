@@ -1,0 +1,17 @@
+Feature,Test,Defaulters / highest level,Non-defaulters / lowest level,p,Effect type,Effect,Significant after Holm
+Age,Mann-Whitney U,36.56,44.41,< 1e-300,Cohen's d,-0.545,True
+Income,Mann-Whitney U,"71,844.72","83,899.17",< 1e-300,Cohen's d,-0.304,True
+LoanAmount,Mann-Whitney U,"144,515.31","125,353.66",< 1e-300,Cohen's d,0.273,True
+CreditScore,Mann-Whitney U,559.29,576.23,8.4e-67,Cohen's d,-0.107,True
+MonthsEmployed,Mann-Whitney U,50.24,60.76,< 1e-300,Cohen's d,-0.308,True
+NumCreditLines,Mann-Whitney U,2.59,2.49,1.7e-46,Cohen's d,0.088,True
+InterestRate,Mann-Whitney U,15.90,13.18,< 1e-300,Cohen's d,0.42,True
+LoanTerm,Mann-Whitney U,36.05,36.02,0.78,Cohen's d,0.002,False
+DTIRatio,Mann-Whitney U,0.51,0.50,2.4e-22,Cohen's d,0.06,True
+Education,Chi-square,12.9% (High School),10.6% (PhD),3.9e-46,Cramér's V,0.029,True
+EmploymentType,Chi-square,13.6% (Unemployed),9.5% (Full-time),1.7e-114,Cramér's V,0.046,True
+MaritalStatus,Chi-square,12.5% (Divorced),10.4% (Married),3.1e-44,Cramér's V,0.028,True
+HasMortgage,Chi-square,12.3% (No),10.9% (Yes),8.0e-31,Cramér's V,0.023,True
+HasDependents,Chi-square,12.7% (No),10.5% (Yes),1.1e-68,Cramér's V,0.035,True
+LoanPurpose,Chi-square,12.3% (Business),10.2% (Home),1.1e-26,Cramér's V,0.022,True
+HasCoSigner,Chi-square,12.9% (No),10.4% (Yes),7.1e-87,Cramér's V,0.039,True
